@@ -10,7 +10,7 @@
 
 ## 📖 项目简介
 
-本项目使用 **嘉立创EDA 专业版** 绘制，是一块以「哈基米」猫娘形象为主题的艺术 PCB 卡片。该形象是 **Google Gemini 的拟人化形象**，由 B 站 UP 主 **@ZipZipPipe** 创作。
+本项目使用 **嘉立创EDA 专业版** 绘制，是一块以「哈基米」猫娘形象为主题的艺术 PCB 卡片。该形象是 **Google Gemini 的拟人化形象**，由 B 站 UP 主 **@ZipZipPipe** 创作；PCB 设计与制作者为 **wjat2333**（[B 站主页](https://space.bilibili.com/28983993?spm_id_from=333.1007.0.0)）。
 
 整块板子没有复杂的电路，重点是把 PCB 当画布：用**双面彩色丝印**还原插画，用**沉金**勾金色边框、星星与装饰线，让成品介于「卡片」和「金属徽章」之间。
 
@@ -76,7 +76,7 @@
 
 ## 📷 实物图预览
 
-> 目前手上还没有实物，先预留两个位置；打样后把 `预览/实物-正面.png`、`预览/实物-背面.png` 替换成实拍图即可，README 不用改。
+> 因为编辑本文档时，还没有收到厂商的生产实物，所以先在这里预留两个图片位置，等待后续补充。
 
 | 正面 | 背面 |
 |:---:|:---:|
@@ -231,7 +231,7 @@ NFC 部分基于 **NT3H2111W0FHKH**（NXP NTAG I2C plus 系列，13.56 MHz，XQF
 - ❌ 禁止：未经授权的商业生产与销售、用于广告或商业引流；
 - ℹ️ 衍生作品需保留署名，并以相同协议共享。
 
-**署名**：© 2026 wjat2333
+**署名**：© 2026 wjat2333（[B 站主页](https://space.bilibili.com/28983993?spm_id_from=333.1007.0.0)）
 
 > 「哈基米」为 Google Gemini 的拟人化同人形象，原作者为 B 站 UP 主 [@ZipZipPipe](https://b23.tv/oK72DdM)；本作品为爱好者同人创作，与 Google 官方无关。
 
@@ -241,7 +241,7 @@ NFC 部分基于 **NT3H2111W0FHKH**（NXP NTAG I2C plus 系列，13.56 MHz，XQF
 
 - 设计平台：[嘉立创EDA 专业版](https://pro.lceda.cn/) / [嘉立创](https://www.jlc.com/)；
 - 角色形象：Google Gemini 拟人化形象，作者 [@ZipZipPipe](https://b23.tv/oK72DdM)（[哔哩哔哩个人空间](https://b23.tv/oK72DdM)）；
-- README 的章节结构参考了 [spasmodiczz/DeepSeek-PCB-Art](https://github.com/spasmodiczz/DeepSeek-PCB-Art)。
+- PCB 制作：wjat2333（[B 站主页](https://space.bilibili.com/28983993?spm_id_from=333.1007.0.0)）。
 
 ---
 
